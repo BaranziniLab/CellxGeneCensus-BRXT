@@ -1,0 +1,33 @@
+{
+  "name": "cellxgenecensusagent",
+  "display_name": "CellxGeneCensusAgent",
+  "description": "MCP adapter for CELLxGENE Census dataset and cell metadata discovery, with guarded API calls for single-cell atlas review.",
+  "version": "0.1.0",
+  "entry_point": "cellxgenecensusagent",
+  "repository": "https://github.com/BaranziniLab/CellxGeneCensusAgent",
+  "license": "Apache-2.0",
+  "tools_count": 6,
+  "env_vars": [
+    {
+      "key": "CELLXGENE_CENSUS_VERSION",
+      "required": false,
+      "auto_propagate": true,
+      "description": "Optional Census version label",
+      "secret": false
+    },
+    {
+      "key": "CELLXGENE_LOG_LEVEL",
+      "required": false,
+      "auto_propagate": true,
+      "description": "Logging level",
+      "secret": false,
+      "default": "INFO"
+    }
+  ],
+  "skills": [
+    {
+      "name": "cellxgene-census-access",
+      "description": "Use CellxGeneCensusAgent for CELLxGENE Census workflows with provenance-first, guarded tool/API access."
+    }
+  ]
+}
