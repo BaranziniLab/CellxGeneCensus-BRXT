@@ -1,0 +1,27 @@
+{
+  "kit_spec": 1,
+  "service": "cellxgene",
+  "service_title": "CELLxGENE Discover curation API",
+  "kind": "adapter",
+  "log_level_env": "CELLXGENE_LOG_LEVEL",
+  "instructions": "CellxGeneCensusAgent reads the CELLxGENE Census (TileDB-SOMA on a public bucket) through the cellxgene-census library. Cheapest first: cellxgene_summary_counts (precomputed counts, no scan), cellxgene_datasets, cellxgene_cell_counts (a capped scan), cellxgene_cell_metadata, and cellxgene_expression_summary (per-gene, per-group summaries that refuse when more than max_cells cells match). obs_filter is a SOMA value filter such as tissue_general == 'lung' and is_primary_data == True. Pin census_version for reproducible numbers. cellxgene_get reads the Discover curation API.",
+  "targets": [
+    {
+      "name": "curation",
+      "title": "CELLxGENE Discover curation API",
+      "base_url": "https://api.cellxgene.cziscience.com",
+      "get_routes": [
+        "/curation/v1/**"
+      ],
+      "max_response_bytes": 20000000,
+      "timeout_s": 60,
+      "documentation": "https://api.cellxgene.cziscience.com/curation/ui/",
+      "examples": [
+        "/curation/v1/collections",
+        "/curation/v1/datasets"
+      ]
+    }
+  ],
+  "id": "cellxgenecensusagent",
+  "display_name": "CellxGeneCensusAgent"
+}

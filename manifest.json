@@ -1,33 +1,33 @@
 {
   "name": "cellxgenecensusagent",
   "display_name": "CellxGeneCensusAgent",
-  "description": "MCP adapter for CELLxGENE Census dataset and cell metadata discovery, with guarded API calls for single-cell atlas review.",
-  "version": "0.1.0",
+  "description": "Query the CELLxGENE Census of single-cell data with the cellxgene-census library: releases, datasets, cell counts, cell metadata and per-group gene expression summaries with size caps, plus the CELLxGENE Discover curation API. Replaces SingleCellOmicsAgent. No key needed.",
+  "version": "0.2.0",
   "entry_point": "cellxgenecensusagent",
   "repository": "https://github.com/BaranziniLab/CellxGeneCensusAgent",
   "license": "Apache-2.0",
-  "tools_count": 6,
+  "tools_count": 8,
   "env_vars": [
     {
       "key": "CELLXGENE_CENSUS_VERSION",
       "required": false,
       "auto_propagate": true,
-      "description": "Optional Census version label",
+      "description": "Census release the tools read when a call names none: stable (default), latest, or a release date such as 2025-11-08",
       "secret": false
     },
     {
       "key": "CELLXGENE_LOG_LEVEL",
       "required": false,
       "auto_propagate": true,
+      "default": "INFO",
       "description": "Logging level",
-      "secret": false,
-      "default": "INFO"
+      "secret": false
     }
   ],
   "skills": [
     {
       "name": "cellxgene-census-access",
-      "description": "Use CellxGeneCensusAgent for CELLxGENE Census workflows with provenance-first, guarded tool/API access."
+      "description": "How to call CellxGeneCensusAgent's tools: CELLxGENE Census releases, datasets, cell counts, cell metadata and per-group expression summaries, plus the curation API."
     }
   ]
 }
