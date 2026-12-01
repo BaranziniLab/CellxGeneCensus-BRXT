@@ -30,7 +30,7 @@ cellxgene-census and tiledbsoma are installed only on non-Windows systems.
 
 * HTTPX, version 0.28.1
   https://github.com/encode/httpx
-  Copyright © 2019, Encode OSS Ltd.
+  Copyright © 2019, [Encode OSS Ltd](https://www.encode.io/).
   Licence: BSD-3-Clause
   Credit: Encode OSS Ltd
 
