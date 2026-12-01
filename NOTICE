@@ -1,4 +1,4 @@
-CellxGeneCensusAgent
+CELLxGENE Census
 Copyright 2026 Baranzini Lab, University of California, San Francisco
 
 Licensed under the Apache License, Version 2.0.
@@ -6,11 +6,48 @@ Licensed under the Apache License, Version 2.0.
 Built with the Biorouter BRXT adapter kit 1.0.1 (Apache-2.0), whose
 files are vendored under src/cellxgenecensusagent/_kit/ and tests/kit_testing/.
 
-Third-party software installed with this extension (not bundled; uv installs it from PyPI,
-except on Windows, where tiledbsoma publishes no wheel):
-- cellxgene-census 1.18.0, MIT, Copyright (c) 2022, Chan Zuckerberg Initiative.
+Third-party software installed as dependencies
+
+cellxgene-census and tiledbsoma are installed only on non-Windows systems.
+
+* cellxgene-census 1.18.0
   https://github.com/chanzuckerberg/cellxgene-census
-- tiledbsoma, MIT, Copyright (c) The Chan Zuckerberg Initiative Foundation and
-  Copyright (c) TileDB, Inc.
+  Copyright (c) 2022, Chan Zuckerberg Initiative
+  Licence: MIT
+  Credit: Chan Zuckerberg Initiative
+
+* tiledbsoma 2.3.0
   https://github.com/single-cell-data/TileDB-SOMA
-Census data are published by CZ CELLxGENE Discover under CC BY 4.0; cite the datasets you use.
+  Copyright (c) The Chan Zuckerberg Initiative Foundation
+  Copyright (c) TileDB, Inc.
+  Licence: MIT
+  Credit: The Chan Zuckerberg Initiative Foundation and TileDB, Inc.
+
+* fastmcp 4.2.4
+  https://github.com/PrefectHQ/fastmcp
+  Licence: Apache-2.0
+  Credit: Prefect
+
+* httpx 0.28.1
+  https://github.com/encode/httpx
+  Copyright © 2019, Encode OSS Ltd.
+  Licence: BSD-3-Clause
+  Credit: Encode OSS Ltd
+
+* pydantic 2.13.4
+  https://github.com/pydantic/pydantic
+  Copyright (c) 2017 to present Pydantic Services Inc. and individual contributors.
+  Licence: MIT
+  Credit: Pydantic Services Inc. and individual contributors
+
+* MCP Python SDK 2.3.0
+  https://github.com/modelcontextprotocol/python-sdk
+  Copyright (c) 2024 Anthropic, PBC
+  Licence: MIT
+  Credit: Anthropic, PBC
+
+CC BY 4.0 Census data credit goes to CZ CELLxGENE Discover and the authors of each dataset. Cite the Census project and the individual studies used.
+
+See “Provenance and credits” in README.md.
+
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
