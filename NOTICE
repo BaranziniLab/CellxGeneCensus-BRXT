@@ -10,37 +10,37 @@ Third-party software installed as dependencies
 
 cellxgene-census and tiledbsoma are installed only on non-Windows systems.
 
-* cellxgene-census 1.18.0
+* cellxgene-census, version 1.18.0
   https://github.com/chanzuckerberg/cellxgene-census
   Copyright (c) 2022, Chan Zuckerberg Initiative
   Licence: MIT
   Credit: Chan Zuckerberg Initiative
 
-* tiledbsoma 2.3.0
+* tiledbsoma, version 2.3.0
   https://github.com/single-cell-data/TileDB-SOMA
   Copyright (c) The Chan Zuckerberg Initiative Foundation
   Copyright (c) TileDB, Inc.
   Licence: MIT
   Credit: The Chan Zuckerberg Initiative Foundation and TileDB, Inc.
 
-* fastmcp 4.2.4
+* FastMCP, version 4.2.4
   https://github.com/PrefectHQ/fastmcp
   Licence: Apache-2.0
   Credit: Prefect
 
-* httpx 0.28.1
+* HTTPX, version 0.28.1
   https://github.com/encode/httpx
   Copyright © 2019, Encode OSS Ltd.
   Licence: BSD-3-Clause
   Credit: Encode OSS Ltd
 
-* pydantic 2.13.4
+* Pydantic, version 2.13.4
   https://github.com/pydantic/pydantic
   Copyright (c) 2017 to present Pydantic Services Inc. and individual contributors.
   Licence: MIT
   Credit: Pydantic Services Inc. and individual contributors
 
-* MCP Python SDK 2.3.0
+* MCP Python SDK, version 2.3.0
   https://github.com/modelcontextprotocol/python-sdk
   Copyright (c) 2024 Anthropic, PBC
   Licence: MIT

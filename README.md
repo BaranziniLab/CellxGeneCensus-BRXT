@@ -79,6 +79,8 @@ Original work of the Baranzini Lab.
 - The [CZ CELLxGENE Discover Census](https://chanzuckerberg.github.io/cellxgene-census/) is credited to CZ CELLxGENE Discover and the authors of each dataset. Its data licence is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite the individual studies used and CZI Single-Cell Biology et al., *CZ CELLxGENE Discover*, bioRxiv (2023), [doi:10.1101/2023.10.30.563174](https://doi.org/10.1101/2023.10.30.563174).
 - Chan Zuckerberg Initiative is credited for the CELLxGENE curation API. The [CZ CELLxGENE site terms](https://cellxgene.cziscience.com/tos), effective January 1, 2026 and reviewed November 29, 2026, identify Chan Zuckerberg Biohub Inc. for the site. Those terms do not name the API host.
 
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
+
 ## License
 
 Apache-2.0. See `LICENSE` and `NOTICE`.
