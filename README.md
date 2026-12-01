@@ -1,4 +1,4 @@
-# CellxGeneCensusAgent
+# CELLxGENE Census
 
 Query the CELLxGENE Census of single-cell data with the cellxgene-census library: releases, datasets, cell counts, cell metadata and per-group gene expression summaries with size caps, plus the CELLxGENE Discover curation API. Replaces SingleCellOmicsAgent. No key needed.
 
@@ -56,6 +56,30 @@ Push a tag `vX.Y.Z` equal to the manifest version to publish a release. The rele
 workflow refuses any other tag. Do not edit `src/cellxgenecensusagent/_kit/` or `tests/kit_testing/`:
 they are vendored from the kit in the Biorouter repository
 (`scripts/brxt-adapter-kit/`, documented in `docs/extensions/brxt-adapter-kit.md`).
+
+## Provenance and credits
+
+Made by the Baranzini Lab (Wanjun Gu, UCSF).
+
+Original work of the Baranzini Lab.
+
+### Sources
+
+| Source | Version | Licence | Credit |
+| --- | --- | --- | --- |
+| [cellxgene-census](https://github.com/chanzuckerberg/cellxgene-census) | 1.18.0 | MIT | Chan Zuckerberg Initiative |
+| [tiledbsoma](https://github.com/single-cell-data/TileDB-SOMA) | 2.3.0 | MIT | The Chan Zuckerberg Initiative Foundation and TileDB, Inc. |
+| [fastmcp](https://github.com/PrefectHQ/fastmcp) | 4.2.4 | Apache-2.0 | Prefect |
+| [httpx](https://github.com/encode/httpx) | 0.28.1 | BSD-3-Clause | Encode OSS Ltd |
+| [pydantic](https://github.com/pydantic/pydantic) | 2.13.4 | MIT | Pydantic Services Inc. and individual contributors |
+| [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | 2.3.0 | MIT | Anthropic, PBC |
+
+### Data and service credits
+
+- The [CZ CELLxGENE Discover Census](https://chanzuckerberg.github.io/cellxgene-census/) is credited to CZ CELLxGENE Discover and the authors of each dataset. Its data licence is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite the individual studies used and CZI Single-Cell Biology et al., *CZ CELLxGENE Discover*, bioRxiv (2023), [doi:10.1101/2023.10.30.563174](https://doi.org/10.1101/2023.10.30.563174).
+- Chan Zuckerberg Initiative is credited for the CELLxGENE curation API. The [CZ CELLxGENE site terms](https://cellxgene.cziscience.com/tos), effective January 1, 2026 and reviewed November 29, 2026, identify Chan Zuckerberg Biohub Inc. for the site. Those terms do not name the API host.
+
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
 
 ## License
 
