@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "cellxgenecensusagent"
-version = "0.2.0"
+version = "0.2.1"
 description = "Query the CELLxGENE Census of single-cell data with the cellxgene-census library: releases, datasets, cell counts, cell metadata and per-group gene expression summaries with size caps, plus the CELLxGENE Discover curation API. Replaces SingleCellOmicsAgent. No key needed."
 readme = "README.md"
 license = {text = "Apache-2.0"}

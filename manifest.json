@@ -2,7 +2,7 @@
   "name": "cellxgenecensusagent",
   "display_name": "CellxGeneCensusAgent",
   "description": "Query the CELLxGENE Census of single-cell data with the cellxgene-census library: releases, datasets, cell counts, cell metadata and per-group gene expression summaries with size caps, plus the CELLxGENE Discover curation API. Replaces SingleCellOmicsAgent. No key needed.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "entry_point": "cellxgenecensusagent",
   "repository": "https://github.com/BaranziniLab/CellxGeneCensusAgent",
   "license": "Apache-2.0",
